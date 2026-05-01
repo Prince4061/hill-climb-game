@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Hill Climb Racing Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="gameContainer">
+    <!-- Stats aur Fuel Bar -->
+    <div id="hud">
+        <div class="hud-item">
+            <span class="icon">⛽</span>
+            <div id="fuelBarContainer"><div id="fuelBar"></div></div>
+        </div>
+        <div class="hud-item">
+            <span class="icon">🪙</span>
+            <span id="coinCount">0</span>
+        </div>
+        <div class="hud-item">
+            <span class="icon">🏁</span>
+            <span id="distance">0 m</span>
+        </div>
+    </div>
+
+    <!-- Game Drawing Area -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Controls (Brake and Gas) -->
+    <div class="controls">
+        <div class="pedal" id="brakeBtn">
+            <div class="grill"></div>
+            <div class="pedal-label">BRAKE</div>
+        </div>
+        <div class="pedal" id="gasBtn">
+            <div class="grill"></div>
+            <div class="pedal-label">GAS</div>
+        </div>
+    </div>
+
+    <!-- Game Over Pop-up -->
+    <div id="overlay">
+        <h1 id="overlayText">GAME OVER</h1>
+        <p id="overlayScore"></p>
+        <button id="retryBtn">RETRY</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
